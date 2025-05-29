@@ -190,15 +190,14 @@ Antes de comenzar con el desarrollo del proyecto es recomendable trabajar en un 
 
     `pip install -r requirements.txt`
 
-https://github.com/pazcrow/proyecto-final-hia/blob/ac2a384992ad001ee11cbe2a13f973b259b3e505/imagenes/pip-requirements.png
+![](https://github.com/pazcrow/proyecto-final-hia/blob/ac2a384992ad001ee11cbe2a13f973b259b3e505/imagenes/pip-requirements.png)
 
 4. Obtención de dataset.
 
 5. Subida de  dataset  en repositorio local:
 
     Para mantener la estrucutura del proyecto . los dataset utilizado  en el proyecto se almacenarán en la carpeta data.
-
-https://github.com/pazcrow/proyecto-final-hia/blob/ac2a384992ad001ee11cbe2a13f973b259b3e505/imagenes/datos.png
+![](https://github.com/pazcrow/proyecto-final-hia/blob/ac2a384992ad001ee11cbe2a13f973b259b3e505/imagenes/datos.png)
 
 ### Preparación de datos:
 
@@ -291,7 +290,7 @@ https://github.com/pazcrow/proyecto-final-hia/blob/ac2a384992ad001ee11cbe2a13f97
 
     a. Para poder generar gráficos es requerido agrupar datos repetidos en categorías, para que de tal manera estas agrupaciones sean utilizadas por las librerías de visualización.
 
-    ![agrupaciones de datos](imagenes/groupby.png)
+![](https://github.com/pazcrow/proyecto-final-hia/blob/ac2a384992ad001ee11cbe2a13f973b259b3e505/imagenes/groupby.png)
 
 4. Creación de gráficas:
 
@@ -334,13 +333,13 @@ El siguiente gráfico nos muestra el salario promedio según el identificador de
 
 El siguiente gráfico nos muestra que hay un equilibrio entre hombre y mujeres contratados en la empresa.
 
-![distribucion de genero](imagenes/genero.png)
+![](https://github.com/pazcrow/proyecto-final-hia/blob/ac2a384992ad001ee11cbe2a13f973b259b3e505/imagenes/genero.png)
 
 ### Gráfico circular: Distribución de empleados por universidad
 
 El siguiente gráfico nos muestra la distribución por universidad, donde nos indica el porcentaje de empleados provenientes de una universidad.
 
-![distribucion de universidad](imagenes/universidad.png)
+![](https://github.com/pazcrow/proyecto-final-hia/blob/ac2a384992ad001ee11cbe2a13f973b259b3e505/imagenes/universidad.png)
 
 # Conclusiones
 
