@@ -172,7 +172,7 @@ Antes de comenzar con el desarrollo del proyecto es recomendable trabajar en un 
 
     El proyecto se encuentra estructurado de la siguiente manera:
 
-    ![Estructura proyecto](imagenes/estructura%20proyecto.png)
+    ![](https://github.com/pazcrow/proyecto-final-hia/blob/main/imagenes/estructura%20proyecto.png)![Estructura proyecto](imagenes/estructura%20proyecto.png)
 
 2. Creación de entorno virtual.
 
