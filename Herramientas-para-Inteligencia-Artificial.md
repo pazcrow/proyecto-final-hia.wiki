@@ -236,8 +236,7 @@ El procedimiento en esta fase incluye:
 
     c. Como último paso se procede a eliminar las columnas que fueron replicada al segundo dataset.
 
-[    ![origen datos](imagenes/columnas-data.png)
-](https://github.com/pazcrow/proyecto-final-hia/blob/ac2a384992ad001ee11cbe2a13f973b259b3e505/imagenes/columnas-data.png)
+![](https://github.com/pazcrow/proyecto-final-hia/blob/ac2a384992ad001ee11cbe2a13f973b259b3e505/imagenes/columnas-data.png)
 
 3. Ejecución de script init.py:
 
@@ -280,7 +279,7 @@ El procedimiento en esta fase incluye:
 
     a. Para poder acceder a los dataset se utiliza la librería pandas y sqlite para poder realizar la lectura de datos.
 
-https://github.com/pazcrow/proyecto-final-hia/blob/ac2a384992ad001ee11cbe2a13f973b259b3e505/imagenes/conn-data.png
+![](https://github.com/pazcrow/proyecto-final-hia/blob/ac2a384992ad001ee11cbe2a13f973b259b3e505/imagenes/conn-data.png)
 
 2. Combinación de datasets:
 
