@@ -190,7 +190,7 @@ Antes de comenzar con el desarrollo del proyecto es recomendable trabajar en un 
 
     `pip install -r requirements.txt`
 
-    ![Instalacion librerias](imagenes/pip-requirements.png)
+https://github.com/pazcrow/proyecto-final-hia/blob/ac2a384992ad001ee11cbe2a13f973b259b3e505/imagenes/pip-requirements.png
 
 4. Obtención de dataset.
 
@@ -198,7 +198,7 @@ Antes de comenzar con el desarrollo del proyecto es recomendable trabajar en un 
 
     Para mantener la estrucutura del proyecto . los dataset utilizado  en el proyecto se almacenarán en la carpeta data.
 
-    ![origen datos](imagenes/datos.png)
+https://github.com/pazcrow/proyecto-final-hia/blob/ac2a384992ad001ee11cbe2a13f973b259b3e505/imagenes/datos.png
 
 ### Preparación de datos:
 
@@ -237,7 +237,8 @@ El procedimiento en esta fase incluye:
 
     c. Como último paso se procede a eliminar las columnas que fueron replicada al segundo dataset.
 
-    ![origen datos](imagenes/columnas-data.png)
+[    ![origen datos](imagenes/columnas-data.png)
+](https://github.com/pazcrow/proyecto-final-hia/blob/ac2a384992ad001ee11cbe2a13f973b259b3e505/imagenes/columnas-data.png)
 
 3. Ejecución de script init.py:
 
@@ -280,7 +281,7 @@ El procedimiento en esta fase incluye:
 
     a. Para poder acceder a los dataset se utiliza la librería pandas y sqlite para poder realizar la lectura de datos.
 
-    ![conexion a fuente de datos](imagenes/conn-data.png)
+https://github.com/pazcrow/proyecto-final-hia/blob/ac2a384992ad001ee11cbe2a13f973b259b3e505/imagenes/conn-data.png
 
 2. Combinación de datasets:
 
@@ -304,13 +305,13 @@ El procedimiento en esta fase incluye:
 
 El siguiente gráfico nos indica que la percepción salarial, donde se observa que el salario promedio no tiene una diferencia significativa entre hombres y mujeres.
 
-![salario vs genero](imagenes/salariovsgenero.png)
+![](https://github.com/pazcrow/proyecto-final-hia/blob/ac2a384992ad001ee11cbe2a13f973b259b3e505/imagenes/salariovsgenero.png)
 
 ### Gráfico de barras: Salario promedio por cargo
 
 El siguiente gráfico nos indica que en promedio el salario por cargo es mayor para los cargos con ID: 28.
 
-![salario vs cargo](imagenes/salariovscargo.png)
+![](https://github.com/pazcrow/proyecto-final-hia/blob/ac2a384992ad001ee11cbe2a13f973b259b3e505/imagenes/salariovscargo.png)
 
 ## Bokeh
 
@@ -318,13 +319,14 @@ El siguiente gráfico nos indica que en promedio el salario por cargo es mayor p
 
 El siguiente gráfico nos muestra la relación entre el salario promedio contra la cantidad de ausencias. Si hay fluctuaciones en el salario conforme incrementa la cantidad de faltas, pero no es un impacto mayor.
 
-![salario vs ausencias](imagenes/salariovsausencias.png)
+![](https://github.com/pazcrow/proyecto-final-hia/blob/ac2a384992ad001ee11cbe2a13f973b259b3e505/imagenes/salariovsausencias.png)
 
 ### Gráfico de barras: Ganancia salarial por desempeño
 
 El siguiente gráfico nos muestra el salario promedio según el identificador de rendimiento.
 
-![salario vs desempeño](imagenes/salariovsdesempeno.png)
+
+![](https://github.com/pazcrow/proyecto-final-hia/blob/ac2a384992ad001ee11cbe2a13f973b259b3e505/imagenes/salariovsdesempeno.png)
 
 ## Plotly
 
